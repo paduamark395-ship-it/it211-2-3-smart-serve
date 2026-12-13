@@ -8,8 +8,8 @@
 | Aizie Botalon | Backend Developer | `Order`, `OrderItem`, `Cart`, `OrderManager`, `OrderStatus`, `MenuItem`, `DataStore` | 7 |
 | Mark Padua | Project Manager | `Main`, `Table`, `Reservation`, `TableManager`, `WaitingList` | 5 |
 | Hazel Ann S. Gunao | Documentation | `BookingRequest`, `BookingRuleException`, `MaxStayRule`, `AdvanceBookingRule`, `OpeningHoursRule`, `MaxUpcomingRule` | 6 |
-| Charly B. Datur | QA / Frontend lead | `BaseConsole`, `CustomerConsole`, `RulesAndQueueTest`, `DataStoreTest` | 4 |
-| Amy Gerero | Frontend / QA | `StaffConsole`, `MenuCategory`, `CustomerTypeTest`, `FullFlowTest` | 4 |
+| Charly B. Datur | Tester/QA / UI/UX | `BaseConsole`, `CustomerConsole`, `RulesAndQueueTest`, `DataStoreTest` | 4 |
+| Amy Gerero | Frontend | `StaffConsole`, `MenuCategory`, `CustomerTypeTest`, `FullFlowTest` | 4 |
 
 Also: Hazel owns the diagrams and README; Mark owns the demo script and final submission.
 
