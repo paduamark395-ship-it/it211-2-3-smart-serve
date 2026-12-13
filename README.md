@@ -23,12 +23,12 @@ Tests (plain Java, no JUnit): `java CustomerTypeTest`, `java RulesAndQueueTest`,
 ## Team and classes
 | Member | Role | Classes they wrote |
 |---|---|---|
-| Janna Adelhene Meji... | Lead Developer | _fill in_ |
-| Aizie Botalon | Backend Developer | _fill in_ |
-| Charly B. Datur | QA / Frontend | _fill in_ |
-| Amy Gerero | Frontend / QA | _fill in_ |
-| Hazel Ann S. Gunao | Documentation | _fill in_ |
-| Mark Padua | Project Manager | _fill in_ |
+| Janna Adelhene Mejira| Lead Developer | Customer, RegularCustomer, MemberCustomer, VipCustomer, CustomerType, BookingRule, BookingRules |
+| Aizie Botalon | Backend Developer | Order, OrderItem, Cart, OrderManager, OrderStatus, MenuItem, DataStore |
+| Charly B. Datur | QA / Frontend | BaseConsole, CustomerConsole, RulesAndQueueTest, DataStoreTest |
+| Amy Gerero | Frontend / QA | StaffConsole, MenuCategory, CustomerTypeTest, FullFlowTest	 |
+| Hazel Ann S. Gunao | Documentation | BookingRequest, BookingRuleException, MaxStayRule, AdvanceBookingRule, OpeningHoursRule, MaxUpcomingRule |
+| Mark Padua | Project Manager | Main, Table, Reservation, TableManager, WaitingList |
 
 ## Design in one paragraph
 `Customer` is abstract; `RegularCustomer`, `MemberCustomer` and `VipCustomer` override discount, queue priority and longest stay, so no code checks the customer type. Booking limits are `BookingRule` objects that `TableManager` runs without knowing what they check, so a new rule is one new class plus one line in `BookingRules`. The consoles only read input and print; managers hold the logic; `DataStore` saves to CSV.
