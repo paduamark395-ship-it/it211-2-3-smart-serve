@@ -38,10 +38,10 @@ Each prints PASS or FAIL for every check and ends with "0 failed" when all is we
 ## Team and classes
 | Member | Role | Classes they wrote |
 |---|---|---|
-| Janna Adelhene Meji... | Lead Developer | `Customer`, `RegularCustomer`, `MemberCustomer`, `VipCustomer`, `CustomerType`, `BookingRule`, `BookingRules` |
+| Janna Adelhene Mejira| Lead Developer | `Customer`, `RegularCustomer`, `MemberCustomer`, `VipCustomer`, `CustomerType`, `BookingRule`, `BookingRules` |
 | Aizie Botalon | Backend Developer | `Order`, `OrderItem`, `Cart`, `OrderManager`, `OrderStatus`, `MenuItem`, `DataStore` |
-| Charly B. Datur | QA / Frontend lead | `BaseConsole`, `CustomerConsole`, `RulesAndQueueTest`, `DataStoreTest` |
-| Amy Gerero | Frontend / QA | `StaffConsole`, `MenuCategory`, `CustomerTypeTest`, `FullFlowTest` |
+| Charly B. Datur | QA / UI / Ux | `BaseConsole`, `CustomerConsole`, `RulesAndQueueTest`, `DataStoreTest` |
+| Amy Gerero | Frontend | `StaffConsole`, `MenuCategory`, `CustomerTypeTest`, `FullFlowTest` |
 | Hazel Ann S. Gunao | Documentation | `BookingRequest`, `BookingRuleException`, `MaxStayRule`, `AdvanceBookingRule`, `OpeningHoursRule`, `MaxUpcomingRule` (also diagrams and this README) |
 | Mark Padua | Project Manager | `Main`, `Table`, `Reservation`, `TableManager`, `WaitingList` (also demo script and submission) |
 
